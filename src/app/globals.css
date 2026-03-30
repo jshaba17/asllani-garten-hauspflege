@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-green: #1a4a1a;
+  --primary-green-light: #2d6b2d;
+  --primary-green-dark: #0f2e0f;
+  --accent-gold: #c8a84b;
+  --accent-gold-light: #d4b85e;
+  --accent-gold-dark: #a68b3a;
+  --background: 0 0% 100%;
+  --foreground: 140 45% 15%;
+  --card: 0 0% 100%;
+  --card-foreground: 140 45% 15%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 140 45% 15%;
+  --primary: 120 47% 20%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 43 52% 54%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 140 10% 96%;
+  --muted-foreground: 140 10% 40%;
+  --accent: 43 52% 54%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 140 10% 85%;
+  --input: 140 10% 85%;
+  --ring: 120 47% 20%;
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-green);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-green-light);
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection styling */
+::selection {
+  background: var(--accent-gold);
+  color: var(--primary-green-dark);
+}
